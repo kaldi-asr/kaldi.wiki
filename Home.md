@@ -6,20 +6,22 @@ To run the example system builds, see egs/README.txt
 
 If you encounter problems (and you probably will), please do not hesitate to contact the developers (see below). In addition to specific questions, please let us know if there are specific aspects of the project that you feel could be improved, that you find confusing, etc., and which missing features you most wish it had.
 
-Kaldi information channels
+## Kaldi information channels
+
 For HOT news about Kaldi see the project site.
 
-## Documentation of Kaldi:
+[Documentation of Kaldi:](http://kaldi-asr.org/doc/)
+* Info about the project, description of techniques, tutorial for C++ coding
+* Doxygen reference of the C++ code
 
-Info about the project, description of techniques, tutorial for C++ coding.
-Doxygen reference of the C++ code.
-Kaldi forums and mailing lists:
+### Kaldi forums and mailing lists
 
-We have two different lists
+We have two different lists:
 
-User list kaldi-help
-Developer list kaldi-developers:
-To sign up to any of those mailing lists, go to http://kaldi-asr.org/forums.html:
+* User list kaldi-help
+* Developer list kaldi-developers
+
+To sign up to any of those mailing lists, go to [http://kaldi-asr.org/forums.html](http://kaldi-asr.org/forums.html)
 
 Development pattern for contributors
 Create a personal fork of the main Kaldi repository in GitHub.
