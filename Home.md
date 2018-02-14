@@ -27,7 +27,7 @@ To sign up to any of those mailing lists, go to [http://kaldi-asr.org/forums.htm
 1. Create a personal fork of the main Kaldi repository in GitHub.
 1. Make your changes in a named branch different from master, e.g. you create a branch my-awesome-feature.
 1. Generate a pull request through the Web interface of GitHub.
-1. As a general rule, please follow Google C++ Style Guide. There are a few exceptions in Kaldi. You can use the Google's cpplint.py to verify that your code is free of basic mistakes.
+1. As a general rule, please follow [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html). There are a few exceptions in Kaldi. You can use the Google's cpplint.py to verify that your code is free of basic mistakes.
 
 ## Platform specific notes
 
