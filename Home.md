@@ -10,29 +10,34 @@ If you encounter problems (and you probably will), please do not hesitate to con
 
 For HOT news about Kaldi see the project site.
 
-[Documentation of Kaldi:](http://kaldi-asr.org/doc/)
+[Documentation of Kaldi](http://kaldi-asr.org/doc/)
 * Info about the project, description of techniques, tutorial for C++ coding
 * Doxygen reference of the C++ code
 
-### Kaldi forums and mailing lists
+[Kaldi forums and mailing lists](http://kaldi-asr.org/forums.html)
 
 We have two different lists:
-
 * User list kaldi-help
 * Developer list kaldi-developers
 
 To sign up to any of those mailing lists, go to [http://kaldi-asr.org/forums.html](http://kaldi-asr.org/forums.html)
 
-Development pattern for contributors
-Create a personal fork of the main Kaldi repository in GitHub.
-Make your changes in a named branch different from master, e.g. you create a branch my-awesome-feature.
-Generate a pull request through the Web interface of GitHub.
-As a general rule, please follow Google C++ Style Guide. There are a few exceptions in Kaldi. You can use the Google's cpplint.py to verify that your code is free of basic mistakes.
-Platform specific notes
-PowerPC 64bits little-endian (ppc64le)
-Kaldi is expected to work out of the box in RHEL >= 7 and Ubuntu >= 16.04 with OpenBLAS, ATLAS, or CUDA.
-CUDA drivers for ppc64le can be found at https://developer.nvidia.com/cuda-downloads.
-An IBM Redbook is available as a guide to install and configure CUDA.
-Android
-Kaldi supports cross compiling for Android using Android NDK, clang++ and OpenBLAS.
-See this blog post for details.
+## Development pattern for contributors
+
+1. Create a personal fork of the main Kaldi repository in GitHub.
+1. Make your changes in a named branch different from master, e.g. you create a branch my-awesome-feature.
+1. Generate a pull request through the Web interface of GitHub.
+1. As a general rule, please follow Google C++ Style Guide. There are a few exceptions in Kaldi. You can use the Google's cpplint.py to verify that your code is free of basic mistakes.
+
+## Platform specific notes
+
+### PowerPC 64bits little-endian (ppc64le)
+
+* Kaldi is expected to work out of the box in RHEL >= 7 and Ubuntu >= 16.04 with OpenBLAS, ATLAS, or CUDA.
+* CUDA drivers for ppc64le can be found at [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads).
+* An IBM Redbook is available as a guide to install and configure CUDA.
+
+### Android
+
+* Kaldi supports cross compiling for Android using Android NDK, clang++ and OpenBLAS.
+* See [this blog post](http://jcsilva.github.io/2017/03/18/compile-kaldi-android/) for details.
