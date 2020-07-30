@@ -2,11 +2,12 @@
 
 A tidbit to keep in mind about the messiness of `std::numeric_limits<T>` when the `T` is a floating-point type. The functions below return the values of a floating-point type `T` which are:
 
-| Member function | Semantics |
-|`std::numeric_limits<T>::lowest()` | the smallest representable value (huge negative number).
-|`std::numeric_limits<T>::denorm_min()` | the smallest positive representable value (very small positive number)
-|`std::numeric_limits<T>::min()` | the smallest positive non-denormal number (also a very small positive number).
-|`std::numeric_limits<T>::max()` | the largest representable value of type `T` (huge positive number).
+| Member function                       | Semantics                                                                      |
+| ------------------------------------- | ------------------------------------------------------------------------------ |
+|`std::numeric_limits<T>::lowest()`     | the smallest representable value (huge negative number).                       |
+|`std::numeric_limits<T>::denorm_min()` | the smallest positive representable value (very small positive number).        |
+|`std::numeric_limits<T>::min()`        | the smallest positive non-denormal number (also a very small positive number). |
+|`std::numeric_limits<T>::max()`        | the largest representable value of type `T` (huge positive number).            |
 
 In other words,
 ```
