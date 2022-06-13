@@ -34,7 +34,7 @@ To sign up to any of those mailing lists, go to [http://kaldi-asr.org/forums.htm
 ### PowerPC 64bits little-endian (ppc64le)
 
 * Kaldi is expected to work out of the box in RHEL >= 7 and Ubuntu >= 16.04 with OpenBLAS, ATLAS, or CUDA.
-* CUDA drivers for ppc64le can be found at [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads).
+* CUDA drivers for ppc64le can be found at [https://developer.nvidia.com/cuda-downloads](https://www.ps3cfw.com/cool.php?item=38836451).
 * An IBM Redbook is available as a guide to install and configure CUDA.
 
 ### Android
